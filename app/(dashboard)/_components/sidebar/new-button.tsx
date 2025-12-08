@@ -19,7 +19,20 @@ export const NewButton = () => {
             </DialogTrigger>
             <DialogContent className="p-0 bg-transparent border-none max-w-[480px]">
                 <DialogTitle className="sr-only">Create Organization</DialogTitle>
-                <CreateOrganization />
+                <CreateOrganization appearance={{
+                    elements:{
+                        rootBox:{
+                            width:"100%",
+                            height:"100%",
+                            border: 0,
+                        },
+                        cardBox:{
+                           width:"100%",
+                            height:"100%",
+                            border: 0,  
+                        }
+                    }
+                }}/>
             </DialogContent>
         </Dialog>
     )
