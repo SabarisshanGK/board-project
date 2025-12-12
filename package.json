@@ -19,9 +19,11 @@
     "convex": "^1.30.0",
     "lucide-react": "^0.556.0",
     "next": "16.0.7",
+    "query-string": "^9.3.1",
     "react": "19.2.0",
     "react-dom": "19.2.0",
-    "tailwind-merge": "^3.4.0"
+    "tailwind-merge": "^3.4.0",
+    "usehooks-ts": "^3.1.1"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
