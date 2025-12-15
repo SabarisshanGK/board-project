@@ -11,7 +11,7 @@ export const SearchInput = () => {
 
     const router = useRouter();
     const [ value , setValue ] = useState("");
-    const debounceValue = useDebounceValue(value,500);
+    const [debounceValue] = useDebounceValue(value,500);
 
     const handleChange = (e: ChangeEvent<HTMLInputElement>) => {
         setValue(e.target.value);
